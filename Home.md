@@ -27,4 +27,5 @@ Diseñado desde cero para proporcionar una inmersión absoluta sin dependencias 
 
 1. Si acabas de descargar el mod, lee la **[Guía de Instalación](Guia-de-Instalacion)** paso a paso.
 2. Consulta la lista completa de atajos de teclado en **[Controles y Teclas](Controles-y-Teclas)**.
-3. Para conocer los detalles operativos de cada herramienta, navega por el menú lateral.
+3. Consulta el compendio normativo en el **[Manual Jurídico Policial](Manual-Juridico-Policial)** con todas las leyes, tipificaciones penales y protocolos de actuación.
+4. Para conocer los detalles operativos de cada herramienta, navega por el menú lateral.
