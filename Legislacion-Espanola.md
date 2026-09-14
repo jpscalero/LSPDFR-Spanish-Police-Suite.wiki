@@ -31,3 +31,14 @@ Toda detención practicada en el mod incluye formalmente la lectura de derechos:
 La comprobación de identidades en el menú **`F9`** y en el terminal SITEL **`F10`** utiliza la tabla matemática del Ministerio del Interior:
 - **Secuencia de 23 letras**: `T R W A G M Y F P D X B N J Z S Q V H L C K E`
 - **Cálculo**: $\text{Letra} = \text{Tabla}[(\text{Número DNI}) \bmod 23]$
+
+---
+
+## 🎮 Consulta y Aplicación Directa en el Juego
+
+Todo el marco normativo está 100% integrado y accesible mientras juegas:
+* **Visor Legal Interactivo**: Pulsa **`F10`** (Terminal SITEL) o **`F9`** (Menú de Intervención) y selecciona **`📖 Manual Jurídico Policial`** para consultar cualquier ley, pena o protocolo sobre la marcha.
+* **Boletines de Sanción DGT**: En **`F10`** $\rightarrow$ `Sanciones DGT` puedes tramitar denuncias de tráfico oficiales con importes en euros y retirada exacta de puntos.
+* **Atestados Penales Judiciales**: En **`F10`** $\rightarrow$ `Redactar Atestado Penal` puedes instruir diligencias penales con las penas del Código Penal y remitirlas al Juzgado de Guardia.
+* **Resoluciones Judiciales Reales**: Al concluir las 72h de custodia, el simulador judicial de `RadioYJusticia` juzga conforme al Código Penal español aplicando agravantes de reincidencia.
+* **Manual Completo**: Consulta el compendio íntegro en el **[Manual Jurídico Policial](Manual-Juridico-Policial)**.
