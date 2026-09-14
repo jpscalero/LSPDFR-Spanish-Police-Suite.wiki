@@ -29,3 +29,4 @@
 * [⚖️ Legislación Española Real](Legislacion-Espanola)
 * [🔧 Solución de Problemas (FAQ)](Solucion-de-Problemas)
 * [🧪 Verificación y Calidad (449 Tests)](Verificacion-Tecnica)
+* [🗺️ Hoja de Ruta (Roadmap)](Roadmap-Futuras-Versiones)
