@@ -28,3 +28,4 @@
 * [📋 Catálogo de 27 Callouts](Misiones-Especiales)
 * [⚖️ Legislación Española Real](Legislacion-Espanola)
 * [🔧 Solución de Problemas (FAQ)](Solucion-de-Problemas)
+* [🧪 Verificación y Calidad (449 Tests)](Verificacion-Tecnica)
